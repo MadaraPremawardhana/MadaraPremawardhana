@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/twin-header.svg" alt="Madara Premawardhana — digital twins, net-zero, simulation" width="100%">
+  <img src="./assets/twin-header.svg" alt="Madara Premawardhana, PhD — digital twins, net-zero, simulation" width="100%">
 </div>
 
 <div align="center">
@@ -8,7 +8,9 @@
 
 <br>
 
-My PhD: virtual models that watched a real system, learned its habits, and then told you what it was about to do. At the time, the system was a photovoltaic solar array, and the question was how much cleaner energy we could pull out of it before the sun went down. Previously, I had worked on military simulators, city blocks, rivers, and a forest.
+What my PhD was about: virtual models that watched a real system, learned its habits, and then told you what it was about to do. At the time, the system was a photovoltaic solar array, and the question was how much cleaner energy we could pull out of it before the sun went down. Previously, I had worked on military simulators, city blocks, rivers, and a forest.
+
+What I'm up to? Building ARIEN, a tool to help you forecast solar with a  digital twin of the world with weather and sunlight
 
 
 ---
